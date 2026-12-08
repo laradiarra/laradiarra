@@ -1,6 +1,4 @@
 
-# Lara Diarra
-
 ### Engenharia de Dados • Arquitetura de Dados • Inteligência Territorial
 
 ## Sobre mim
