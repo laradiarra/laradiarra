@@ -66,7 +66,3 @@ socioambientais e análise territorial.
 Arquitetura de aplicações, documentação técnica,
 modularidade e desenvolvimento de sistemas.
 
----
-
-Transformando dados dispersos em informação estruturada,
-confiável e aplicável a problemas reais.
