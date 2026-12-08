@@ -3,6 +3,8 @@
 
 ## Sobre mim
 
+Olá, eu sou a Lara! 👋🏾
+
 Sou analista de dados com experiência no desenvolvimento de
 infraestruturas de dados, modelagem de bancos relacionais e
 geoespaciais, pipelines de ETL e integração de sistemas.
